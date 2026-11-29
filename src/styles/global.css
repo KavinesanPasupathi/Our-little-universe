@@ -1,0 +1,11 @@
+:root {
+  --rose: #ff7aa8; --rose-deep: #e0457b; --burgundy: #3a0f2a; --wine: #5e1a45; --lavender: #b99be0;
+  --gold: #e8c277; --soft: #fff3ea; --ink: #2a0a20;
+  --display: "Playfair Display", Georgia, serif; --serif: "Cormorant Garamond", Georgia, serif; --script: "Dancing Script", cursive;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body, #root { margin: 0; height: 100%; background: #1a0714; overflow: hidden; overscroll-behavior: none; }
+body { font-family: var(--serif); color: var(--soft); -webkit-font-smoothing: antialiased; }
+button { font-family: inherit; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
